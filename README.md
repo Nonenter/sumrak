@@ -2,9 +2,9 @@
 
 Лаунчер игр для Windows 10 и 11. Сейчас внутри **Сумрак FPV**: шутер с FPV-дронами, где с друзьями играют по короткому коду.
 
-## [Скачать Nasri Launcher 4.2](https://github.com/Nonenter/sumrak/raw/main/v42/NasriLauncher.exe)
+## [Скачать Nasri Launcher 4.3](https://github.com/Nonenter/sumrak/raw/main/v43/NasriLauncher.exe)
 
 Откройте скачанный `NasriLauncher.exe`. Если Windows покажет синее окно, нажмите «Подробнее», потом «Выполнить в любом случае».
 Дальше лаунчер обновляется сам.
 
-**Что нового в 4.2:** Новый Nasri Launcher: вкладки слева, список игр, другой фон. Дрон летает на 200 метров без помех
+**Что нового в 4.3:** Дроном можно управлять с пульта RadioMaster Pocket и других на EdgeTX, настройка во вкладке «Настройки»
