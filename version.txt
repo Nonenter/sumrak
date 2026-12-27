@@ -1,8 +1,8 @@
 app sumrak-fpv
-build 43
-version 4.3
-size 24241925
-sha256 fa8441c58c707bebf5a0bd8f8b03fd18971807e92864220622e0ee025e8627d5
-file v43/NasriLauncher.exe
-note Дроном можно управлять с пульта RadioMaster Pocket и других на EdgeTX, настройка во вкладке «Настройки»
-sig 3045022100dd478ea73fb554603b2c838233277d0cac904ec1980695deb81c4a874961b81202203c0d8b79cb87bcaaec19f77fd9e401a85d104239a5f79c6dd5b7a84cb8fea7a5
+build 44
+version 4.4
+size 24254071
+sha256 50d0073d46755760b7d50925aa03d677a7210306882c8d427444ba0703af2d5f
+file v44/NasriLauncher.exe
+note На дроне появился тепловизор: правая кнопка, 5 секунд раз в 30, видно людей за стенами
+sig 3044022061aef52491dbe7e775b08ddd7c3528c3a8b834b6fabc5e7589ef604a419da3120220777314688194ce8a86ac7b80c2075ea8a5faf10e5db7f19cc113081c954da384
