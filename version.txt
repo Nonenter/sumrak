@@ -1,8 +1,8 @@
 app sumrak-fpv
-build 45
-version 4.5
-size 24807751
-sha256 eaec2c943480dcc57ef225b40213f8a55063c57ef3a9fe7548c13a8b3264e099
-file v45/NasriLauncher.exe
-note Новая игра «Песок и сталь»: бои гладиаторов на мечах, по сети до 8 человек по коду, друг против друга или вместе против волн
-sig 304502202d48e425df8d7b720e4577a3a55c29ab90ab71c5b208a6873c97c032bb7081280221009a7f705df6120013ef985029d29c92c2697d964da287eefe4718836658a4edcf
+build 46
+version 4.6
+size 25531330
+sha256 4c105273e5e8e4fa2f603d9858a1095b72fc419b0060868c5949d832f789f36d
+file v46/NasriLauncher.exe
+note «Песок и сталь» теперь целиком на C++: своё окно без браузера, работает быстрее
+sig 3044022014b4c82828553bbd647b13ac3f994b4597b6ce49629a273382444730083a03ba0220739234d40a79de86484facdb0587502de9f3600d446fcbee32918486a866f281
