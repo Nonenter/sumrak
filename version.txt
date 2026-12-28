@@ -1,8 +1,8 @@
 app sumrak-fpv
-build 44
-version 4.4
-size 24254071
-sha256 50d0073d46755760b7d50925aa03d677a7210306882c8d427444ba0703af2d5f
-file v44/NasriLauncher.exe
-note На дроне появился тепловизор: правая кнопка, 5 секунд раз в 30, видно людей за стенами
-sig 3044022061aef52491dbe7e775b08ddd7c3528c3a8b834b6fabc5e7589ef604a419da3120220777314688194ce8a86ac7b80c2075ea8a5faf10e5db7f19cc113081c954da384
+build 45
+version 4.5
+size 24807751
+sha256 eaec2c943480dcc57ef225b40213f8a55063c57ef3a9fe7548c13a8b3264e099
+file v45/NasriLauncher.exe
+note Новая игра «Песок и сталь»: бои гладиаторов на мечах, по сети до 8 человек по коду, друг против друга или вместе против волн
+sig 304502202d48e425df8d7b720e4577a3a55c29ab90ab71c5b208a6873c97c032bb7081280221009a7f705df6120013ef985029d29c92c2697d964da287eefe4718836658a4edcf
