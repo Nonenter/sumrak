@@ -1,8 +1,8 @@
 app sumrak-fpv
-build 48
-version 4.8
-size 29508273
-sha256 dc9689464b20950ff971dacbebca20a34a215c91983b318f22fd71d151e50f0c
-file v48/NasriLauncher.exe
-note Шестая передача: новые движения борца, раненый хромает, три разных удара
-sig 3046022100f74f527de560b48634f8684a5f3e4e2ceb44f7c4d57f26d63f7929c09dcefdc2022100be8787b7f1b1b2a6a466e872f1328271a94ad5795edb32a321b010441358a9ac
+build 49
+version 4.9
+size 29526851
+sha256 57fea04e459511e818f7d0dcb7f628f105e914777584722388cd1198050a0a0d
+file v49/NasriLauncher.exe
+note Шестая передача: обзор вдвое шире, миникарта с нажатием по врагам, кнопка Старт для свободного бега
+sig 3045022100dfa7a230e591e1b87ebabeeb4ddef3d2accebb6e9cad4aa263d6ba2283f5c5180220361382a59000c4e5463df62a6dde3d133b41d9d3198d9d12c8e254cf6f681e7f
