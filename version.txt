@@ -1,8 +1,8 @@
 app sumrak-fpv
-build 46
-version 4.6
-size 25531330
-sha256 4c105273e5e8e4fa2f603d9858a1095b72fc419b0060868c5949d832f789f36d
-file v46/NasriLauncher.exe
-note «Песок и сталь» теперь целиком на C++: своё окно без браузера, работает быстрее
-sig 3044022014b4c82828553bbd647b13ac3f994b4597b6ce49629a273382444730083a03ba0220739234d40a79de86484facdb0587502de9f3600d446fcbee32918486a866f281
+build 47
+version 4.7
+size 29385398
+sha256 55f4374dc6d5d59c7dbf780636cf9e08962cc5430d18e1c873df2970f008ea50
+file v47/NasriLauncher.exe
+note Новая игра «Шестая передача»: борцы с моторами, разгон коробкой передач мышкой, онлайн по коду и бои с ботами
+sig 30450220602fdecbd53f7c159e557ffdabced14d8fa0e08ce3975275361162a9771adb5b022100e45b3ca1440d996a491ec2b2922bc4983840c5097ce3d35c3702fb4d67727e87
