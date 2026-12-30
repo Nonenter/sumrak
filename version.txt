@@ -1,8 +1,8 @@
 app sumrak-fpv
-build 47
-version 4.7
-size 29385398
-sha256 55f4374dc6d5d59c7dbf780636cf9e08962cc5430d18e1c873df2970f008ea50
-file v47/NasriLauncher.exe
-note Новая игра «Шестая передача»: борцы с моторами, разгон коробкой передач мышкой, онлайн по коду и бои с ботами
-sig 30450220602fdecbd53f7c159e557ffdabced14d8fa0e08ce3975275361162a9771adb5b022100e45b3ca1440d996a491ec2b2922bc4983840c5097ce3d35c3702fb4d67727e87
+build 48
+version 4.8
+size 29508273
+sha256 dc9689464b20950ff971dacbebca20a34a215c91983b318f22fd71d151e50f0c
+file v48/NasriLauncher.exe
+note Шестая передача: новые движения борца, раненый хромает, три разных удара
+sig 3046022100f74f527de560b48634f8684a5f3e4e2ceb44f7c4d57f26d63f7929c09dcefdc2022100be8787b7f1b1b2a6a466e872f1328271a94ad5795edb32a321b010441358a9ac
